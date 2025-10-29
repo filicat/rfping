@@ -1,0 +1,19 @@
+[database]
+host = "10.12.1.14"
+port = 5432
+username = "rfping"
+password = "jxpg.0114"
+database = "rfping"
+max_connections = 5
+
+[wechat_enterprise]
+client_id = "wwb78b2df97d981830"
+client_secret = "rj94tIMjQvTSq0ZqqKJzrSib6U6CpQ2h1-NczRBRzZw"
+agent_id = "1000019"
+agent_app_secret = "nsX9TsdXPpSA0e3ELn5AP1Vz5jXOw7wOWG3cNpHnhb0"
+
+[notification]
+recipients = [
+    "lianghf@minglidagroup.com"
+]
+offline_threshold_minutes = 5
